@@ -1,0 +1,155 @@
+/* ==========================================================================
+   1. Reset y Fondo General (Degradado Premium)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Degradado profundo de Azul Oscuro a Violeta */
+    background: linear-gradient(135deg, #0b0f19 0%, #1e1b4b 50%, #3b0764 100%);
+    padding: 20px;
+}
+
+.vcard-container {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ==========================================================================
+   2. Encabezado
+   ========================================================================== */
+.vcard-header {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.logo-placeholder {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px auto;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.vcard-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.vcard-header p {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-top: 5px;
+}
+
+/* ==========================================================================
+   3. La Fórmula del Glassmorphism
+   ========================================================================== */
+.glass-card {
+    /* Fondo blanco con opacidad muy baja (5%) */
+    background: rgba(255, 255, 255, 0.05);
+    /* El truco mágico: desenfoca lo que está detrás de la tarjeta */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    /* Borde fino semi-transparente para simular el espesor del vidrio */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 20px;
+    color: #ffffff;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Contenido de las tarjetas */
+.card-brand {
+    font-weight: bold;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.brand-mp { color: #00b1ea; }
+.brand-bbva { color: #004481; }
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.card-info .label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #94a3b8;
+    letter-spacing: 1px;
+}
+
+.card-info .value {
+    font-size: 1rem;
+    font-family: monospace; /* Facilita la lectura de números grandes como el CBU */
+    color: #f1f5f9;
+}
+
+/* ==========================================================================
+   4. Botones Interactivos
+   ========================================================================== */
+.btn-copy {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-copy:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Estado activo/copiado inyectado por JS */
+.btn-copy.success {
+    background: #10b981; /* Verde esmeralda */
+    border-color: #10b981;
+    color: #ffffff;
+}
+
+/* Botón de Llamado a la Acción (CTA) */
+.btn-cta {
+    background: #ffffff;
+    color: #0b0f19;
+    text-align: center;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    box-shadow: 0 4px 14px rgba(255, 255, 255, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.3);
+}
